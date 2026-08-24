@@ -11,7 +11,7 @@ function createBot() {
         host: '162.55.80.246', 
         port: 14492,          
         username: 'ChunkyBot',
-        version: false // Automatically detects server version
+        version: '1.21' // Automatically detects server version
     });
 
     bot.on('spawn', () => {
